@@ -1,0 +1,32 @@
+# Changelog
+
+See also the [releases](https://github.com/eduardoabreu81/fibo2-forge-neo/releases).
+
+## v0.3.3 - Diffusers LoRAs
+
+- **LoRAs from diffusers / PEFT trainers** - LoRAs that train the attention layers under their diffusers names (`to_q`, `to_k`, `to_v`, `to_out.0`) now load instead of being skipped with "LoRA mismatch" - for example [ForceEdit](https://huggingface.co/ming0531/ForceEdit) for Edit Turbo - see [LoRAs](LoRAs) ([#6](https://github.com/eduardoabreu81/fibo2-forge-neo/issues/6), thanks to [@Marek778-ops](https://github.com/Marek778-ops) for the report)
+
+## v0.3.0 - Large Pictures
+
+- **[FIBO 2] RoPE scale** - ComfyUI's ScaleROPE for pictures well above 1 MP, which otherwise turn into a wider scene with smaller subjects (thanks to [@aoleg](https://github.com/aoleg))
+- **Auto, on by default** - pictures above 1 MP keep the framing of 1 MP, set from each pass's size, Hires fix included; turn it off to use the slider (0.7 to 1)
+- **Settings moved** - every FIBO 2 setting is now under **Settings → Extensions → FIBO 2**; saved values carry over
+
+This version brings together the three steps of [PR #5](https://github.com/eduardoabreu81/fibo2-forge-neo/pull/5), whose commits are labeled 0.3.0, 0.3.1 and 0.3.2.
+
+## v0.2.0 - Fused Kernels
+
+- **Faster steps** - the model runs on comfy-kitchen's fused kernels, as ComfyUI does for FIBO 2.0 (thanks to [@aoleg](https://github.com/aoleg), [PR #2](https://github.com/eduardoabreu81/fibo2-forge-neo/pull/2))
+- **[FIBO 2] Fused kernels** setting - off runs the previous path, for comparisons
+- **A new shape for a picture** - a portrait made landscape, with the model drawing the sides - see [Changing the Shape](Changing-the-Shape) ([#1](https://github.com/eduardoabreu81/fibo2-forge-neo/issues/1))
+- **Edits repeat** - the same edit with the same seed now gives the same picture every time ([PR #4](https://github.com/eduardoabreu81/fibo2-forge-neo/pull/4))
+- **A single ImageStitch picture sets the size** - about 1 megapixel in its proportions, so faces no longer change with the sliders' size ([#1](https://github.com/eduardoabreu81/fibo2-forge-neo/issues/1), [PR #3](https://github.com/eduardoabreu81/fibo2-forge-neo/pull/3))
+
+## v0.1.0 - First Release
+
+- **FIBO 2.0 in Forge Neo** - Bria's Dev and Edit Turbo models, with their Qwen3-VL 4B text encoder, in INT8 or GGUF
+- **Structured captions** - Bria's JSON captions (VGL), cleaned as in training, or plain text - see [Text to Image](Text-to-Image)
+- **Text that renders** - each `text_render` entry is shown to the text encoder as a picture of its words, accents included - see [Text Rendering](Text-Rendering)
+- **Editing in img2img** - Edit Turbo changes the img2img picture following your instruction; ImageStitch adds more pictures, Inpaint limits the change to a painted area - see [Editing](Editing)
+- **Upstream's schedule** - the shift follows the picture's size, as Bria's pipeline sets it
+- **fibo2** UI preset - Dev's settings, ready to generate

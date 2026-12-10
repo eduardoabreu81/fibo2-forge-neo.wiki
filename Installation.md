@@ -1,0 +1,36 @@
+# Installation
+
+1. Open Forge Neo and go to **Extensions** → **Install from URL**
+2. Paste `https://github.com/eduardoabreu81/fibo2-forge-neo`, click **Install** and restart the WebUI
+3. Download the files from [Comfy-Org/Fibo-2.0](https://huggingface.co/Comfy-Org/Fibo-2.0) and put them in the usual folders:
+
+| Part | File | Folder |
+| :--- | :--- | :--- |
+| FIBO 2.0 checkpoint | `fibo2_dev_int8_convrot` and/or `fibo2_edit_turbo_int8_convrot` | `models/Stable-diffusion` |
+| Qwen3-VL 4B text encoder | `qwen3vl_4b_int8_convrot` | `models/text_encoder` |
+| FLUX.2 autoencoder | `flux2-vae` | `models/VAE` |
+
+4. Restart Forge Neo again, so the new text encoder shows up in the list
+5. Pick the **fibo2** UI preset, the checkpoint, and the text encoder and autoencoder under **VAE / Text Encoder**
+
+> [!Tip]
+> Already using FLUX.2? `flux2-vae` is the same autoencoder - you have it.
+
+## GGUF instead of INT8
+
+GGUF checkpoints go in the same folder and load the same way. Q4_K_M is about 5-6 GB instead of 8.4 GB:
+
+- [vantagewithai](https://huggingface.co/vantagewithai/Fibo-2.0-Dev-and-Edit-Turbo-ComfyUI-GGUF) - Dev and Edit Turbo
+- [Abiray](https://huggingface.co/Abiray/Fibo-2.0-edit-turbo-GGUF) - Edit Turbo
+
+See [Models and Speed](Models-and-Speed) for how they compare.
+
+## Updating
+
+**Extensions** → **Check for updates** → **Apply and restart UI**.
+
+If Forge Neo says the extension is up to date right after a network problem (the internet was down while it checked), run **Check for updates** again once the connection is back. If it still says "latest", the extension folder may need a `git fetch`: open a terminal in `extensions/fibo2-forge-neo`, run `git fetch`, and check again.
+
+## Something missing?
+
+The extension checks your Forge Neo at startup. If a file is missing it says which one in the console, with a `[FIBO 2]` prefix, instead of failing with a generic error. On a Forge Neo that is too old it stays off and tells you so - Forge Neo itself keeps working.

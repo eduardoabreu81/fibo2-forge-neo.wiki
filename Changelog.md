@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/fibo2-forge-neo/releases).
 
+## v0.3.4 - Faster Edits on 8 GB Cards
+
+- **Edits no longer spill out of the GPU** - Forge now keeps enough memory free for an edit, counting the picture being edited as ComfyUI does. With a small quantized checkpoint on an 8 GB card the edit used to overflow into system memory: on an RTX 2070, a 1024x1024 edit with the W4A8 Edit Turbo went from 3-4 minutes to about 1 minute. Pictures come out the same, and INT8 edits and text-to-image keep their speed
+
 ## v0.3.3 - Diffusers LoRAs
 
 - **LoRAs from diffusers / PEFT trainers** - LoRAs that train the attention layers under their diffusers names (`to_q`, `to_k`, `to_v`, `to_out.0`) now load instead of being skipped with "LoRA mismatch" - for example [ForceEdit](https://huggingface.co/ming0531/ForceEdit) for Edit Turbo - see [LoRAs](LoRAs) ([#6](https://github.com/eduardoabreu81/fibo2-forge-neo/issues/6), thanks to [@Marek778-ops](https://github.com/Marek778-ops) for the report)

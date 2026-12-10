@@ -25,6 +25,19 @@ GGUF checkpoints go in the same folder and load the same way. Q4_K_M is about 5-
 
 See [Models and Speed](Models-and-Speed) for how they compare.
 
+## W4A8 for 8 GB cards
+
+[eduardoabreu81/fibo-2.0-w4a8](https://huggingface.co/eduardoabreu81/fibo-2.0-w4a8) has W4A8 files of 4.9 GB, in the same folder too: Edit Turbo, and a Dev file not tested yet. They need the extension's v0.3.4 or newer.
+
+On an RTX 2070 (8 GB), with Edit Turbo at 1024x1024 and 4 steps:
+
+| | INT8 ConvRot | W4A8 |
+| :--- | ---: | ---: |
+| Text to image | 30-35 s | 32 s |
+| Edit (one picture) | 32 s | 63 s |
+
+W4A8 runs at full speed on RTX 30 series cards or newer. On older cards, choose INT8 if you edit a lot and have the disk space.
+
 ## Updating
 
 **Extensions** → **Check for updates** → **Apply and restart UI**.

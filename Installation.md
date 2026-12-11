@@ -11,7 +11,7 @@
 | FLUX.2 autoencoder | `flux2-vae` | `models/VAE` |
 
 4. Restart Forge Neo again, so the new text encoder shows up in the list
-5. Pick the **fibo2** UI preset, the checkpoint, and the text encoder and autoencoder under **VAE / Text Encoder**
+5. Pick the **FIBO 2.0** UI preset (**fibo2** on an older Forge Neo), the checkpoint, and the text encoder and autoencoder under **VAE / Text Encoder**
 
 > [!Tip]
 > Already using FLUX.2? `flux2-vae` is the same autoencoder - you have it.

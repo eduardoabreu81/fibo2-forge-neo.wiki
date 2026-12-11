@@ -15,7 +15,7 @@ Same prompt and seed: *A red fox curled asleep in fresh snow at the edge of a pi
 
 ![Dev at 30 and at 50 steps](images/dev-30-vs-50.jpg)
 
-Bria's own pipeline runs Dev at 50 steps, and so does the **fibo2** preset. At 30 the picture is already finished and nearly the same - lower the steps when you are trying prompts, and go back to 50 for the one you keep.
+Bria's own pipeline runs Dev at 50 steps, and so does the **FIBO 2.0** preset (**fibo2** on an older Forge Neo). At 30 the picture is already finished and nearly the same - lower the steps when you are trying prompts, and go back to 50 for the one you keep.
 
 ## INT8 or GGUF?
 

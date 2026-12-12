@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/fibo2-forge-neo/releases).
 
+## v0.4.0 - Forge Neo's New Presets
+
+- **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The preset is now called **FIBO 2.0** and shows in Forge's **Preset Editor** (Settings > System), where you can change it, as the **FIBO2** page of Settings did
+- **Dev and Edit Turbo suggestions for Model Profiles** - with [Model Profiles](https://github.com/eduardoabreu81/sd-model-profiles-neo) installed, a **Dev** profile (Euler, Simple, 50 steps, CFG 5) and an **Edit Turbo** profile (Euler, Simple, 4 steps, CFG 1) are suggested
+
 ## v0.3.4 - Faster Edits on 8 GB Cards
 
 - **Edits no longer spill out of the GPU** - Forge now keeps enough memory free for an edit, counting the picture being edited as ComfyUI does. With a small quantized checkpoint on an 8 GB card the edit used to overflow into system memory: on an RTX 2070, a 1024x1024 edit with the W4A8 Edit Turbo went from 3-4 minutes to about 1 minute. Pictures come out the same, and INT8 edits and text-to-image keep their speed

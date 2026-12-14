@@ -2,6 +2,14 @@
 
 See also the [releases](https://github.com/eduardoabreu81/fibo2-forge-neo/releases).
 
+## v0.5.0 - Runs On reForge
+
+- **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6), which loads FIBO 2 on ComfyUI's code; structured captions, the null caption and text rendering already work there, and the extension adds what reForge lacks without changing any reForge file
+- **Editing on reForge** - reForge's own **Reference images** field (up to three), sized as upstream sizes them, inside the edit JSON
+- **JSON captions survive sd-dynamic-prompts** on reForge
+- **Not on reForge yet** - masked edits, changing the shape, and the text pictures only from the middle of the generation
+- **Forge Neo unchanged** - everything works as in v0.4.0
+
 ## v0.4.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The preset is now called **FIBO 2.0** and shows in Forge's **Preset Editor** (Settings > System), where you can change it, as the **FIBO2** page of Settings did

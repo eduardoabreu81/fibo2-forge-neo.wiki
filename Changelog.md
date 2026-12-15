@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/fibo2-forge-neo/releases).
 
+## v0.6.1 - Right Shift At Every Size On Current Forge Neo
+
+- **Every picture size gets its own settings again** - since its December 13 update, Forge Neo no longer tells the extension how large the picture is, so every size was generated with the shift and RoPE scale of 1024x1024, Hires fix included. Fixed, also for the extra passes that Visage's refine and ADetailer run; older Forge Neo versions keep working ([#7](https://github.com/eduardoabreu81/fibo2-forge-neo/pull/7), thanks to [@aoleg](https://github.com/aoleg))
+- **Reload UI keeps FIBO 2 on** - after Reload UI the extension took its own model for Forge Neo's native support and turned itself off ([#7](https://github.com/eduardoabreu81/fibo2-forge-neo/pull/7), thanks to [@aoleg](https://github.com/aoleg))
+- **Edit Turbo in large pictures** - the README now recommends 8 steps or more above 1 MP: in a 2048x1536 test, 4 steps left plastic-looking skin and a fine weave over the picture
+
 ## v0.6.0 - Masked Edits And New Shapes On reForge
 
 - **Masked edits on reForge** - in img2img Inpaint, paint the area, write the change and set Denoising strength to 1: the img2img picture is the one edited, with the painted area greyed out for the model, as on Forge Neo

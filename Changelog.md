@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/fibo2-forge-neo/releases).
 
+## v0.6.2 - Edits With Any Seed
+
+- **Edits with the seed that made the picture come out right** - editing a picture with the seed and size that made it gave a harsher picture, and left an edit of the whole scene half done: asked for night, the sky went dark and the city below stayed in daylight. Any seed works now, on Forge Neo and on reForge. Edits with the same seed and settings as before come out different; text-to-image pictures stay the same, pixel for pixel
+- **Day to night works** - the README and this wiki used to say that Edit Turbo barely changes the light of a whole scene. The test behind that line had made the picture and the edit with the same seed
+
 ## v0.6.1 - Right Shift At Every Size On Current Forge Neo
 
 - **Every picture size gets its own settings again** - since its December 13 update, Forge Neo no longer tells the extension how large the picture is, so every size was generated with the shift and RoPE scale of 1024x1024, Hires fix included. Fixed, also for the extra passes that Visage's refine and ADetailer run; older Forge Neo versions keep working ([#7](https://github.com/eduardoabreu81/fibo2-forge-neo/pull/7), thanks to [@aoleg](https://github.com/aoleg))

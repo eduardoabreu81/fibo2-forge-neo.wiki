@@ -17,13 +17,17 @@ The picture is `<image_1>` in the instruction. Saying "the fox" alone works too,
 
 **Adding, removing and swapping things** - clothes, objects, colors - is what Edit Turbo does best.
 
-**Changing the light of the whole scene barely works:**
+**Changing the light of the whole scene** works too:
 
-![The fox, and two attempts to turn the scene to night](images/edit-light.jpg)
+![A fox courier over a fantasy city by day, the edit to night before version 0.6.2, and the edit now](images/edit-light.jpg)
 
-Asked for a clear night with a full moon, Edit Turbo added the moon but kept the afternoon light; asked to change the time of day to night, it only made the picture a little bluer.
+*Change the day to night: a dark starry sky with a full moon, and the windows of the city lit. Keep the fox, its jetpack and the parcel exactly as they are.* The sky, the city and its windows changed and the fox stayed, with two pictures and several seeds. The light on the fox stays the daylight of the picture, and the model can draw two moons. Edit Turbo, 4 steps, on an A40.
 
-Edits also tend to come out a little more saturated and sharper than the original - you can see it in the fox's fur above.
+## Any seed works
+
+Before version 0.6.2, an edit with the seed and size that had made its picture came out harsher, and an edit of the whole scene half done, as in the middle picture above: it started from the very noise the picture had grown from. The extension now shuffles the noise of every edit, so any seed works, also that one. The same seed and picture still give the same edit.
+
+The pictures further down this page and the scarf above were made before that, with seed 42. If your own edits look harsh, or the light of a scene barely changes, update the extension.
 
 ## Say exactly what to change
 

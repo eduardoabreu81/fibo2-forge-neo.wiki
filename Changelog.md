@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/fibo2-forge-neo/releases).
 
+## v0.6.3 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.6.2 - Edits With Any Seed
 
 - **Edits with the seed that made the picture come out right** - editing a picture with the seed and size that made it gave a harsher picture, and left an edit of the whole scene half done: asked for night, the sky went dark and the city below stayed in daylight. Any seed works now, on Forge Neo and on reForge. Edits with the same seed and settings as before come out different; text-to-image pictures stay the same, pixel for pixel
